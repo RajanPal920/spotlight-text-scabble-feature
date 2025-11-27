@@ -1,0 +1,75 @@
+@font-face {
+  font-family: moon;
+  src: url(Moon-Knight-Font/MOONFARK-goova-studio.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+
+}
+
+:root {
+  --x: 400px;
+  --y: 4000px;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background-size: cover;
+  position: relative;
+}
+video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  z-index: 10;
+
+  background: radial-gradient(
+    200px at var(--x) var(--y),
+    rgba(255, 255, 255, 0),
+    rgb(0, 0, 0)
+  );
+}
+p {
+  z-index: 11;
+  top: 55%;
+  left: 15%;
+  position: absolute;
+  color:silver;
+  font-size: 150px;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: mone;
+  white-space: nowrap;
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 2s
+}
+p>span{
+  color: rgb(255, 253, 253);
+}
+img{
+  z-index: 11;
+  top: 35%;
+  left: 35%;
+  position: absolute;
+  width: 30%;
+  height: 30%;
+  object-fit: cover;
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 2s
+}
